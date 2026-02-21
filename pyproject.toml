@@ -1,0 +1,11 @@
+[project]
+name = "markdown-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bleach>=6.3.0",
+    "markdown>=3.10.2",
+    "pygments>=2.19.2",
+]
